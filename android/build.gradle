@@ -1,31 +1,20 @@
 group 'dev.tutorialwork.cloud_kit'
 version '1.0'
 
-buildscript {
-    repositories {
-        google()
-        jcenter()
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:7.4.2'
-    }
-}
-
 rootProject.allprojects {
     repositories {
         google()
-        jcenter()
+        mavenCentral()
     }
 }
 
 apply plugin: 'com.android.library'
 
 android {
-    namespace "dev.tutorialwork.cloud_kit"
-    compileSdkVersion 33
+    namespace 'dev.tutorialwork.cloud_kit'
+    compileSdk 34
 
     defaultConfig {
-        minSdkVersion 21
+        minSdk 21
     }
 }
